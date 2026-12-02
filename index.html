@@ -1,7 +1,124 @@
 <!DOCTYPE html>
-<html>
-  <body style="font-family: sans-serif; text-align: center; margin-top: 50px;">
-    <h1>Hello World! 🚀</h1>
-    <p>Hosted with GitHub Pages — <strong>Update Successful!</strong></p>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of B. Sesha Rohith — B.Tech Computer Science student, developer and creative designer.">
+  <title>Rohith | Developer & Creative</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="header">
+    <nav class="nav container">
+      <a class="logo" href="#home">R<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">More</a>
+        <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO INTERNSHIP & COLLABORATION</div>
+        <p class="intro">Hey, I'm</p>
+        <h1>B. Sesha <span>Rohith.</span></h1>
+        <h2>Developer in progress. <em>Creator by nature.</em></h2>
+        <p class="hero-text">I’m a Computer Science undergraduate who enjoys building useful digital products, exploring AI, and turning ideas into clean, thoughtful experiences.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work <span>↘</span></a>
+          <a class="button secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-meta"><span>📍 India</span><span>🎓 B.Tech · Computer Science</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="profile-card">
+          <div class="profile-top"><span>ROHITH / 2026</span><span class="tiny-dot"></span></div>
+          <div class="monogram">R<span>.</span></div>
+          <div class="profile-bottom"><span>BUILDING<br>WHAT'S NEXT</span><span class="arrow-mark">↗</span></div>
+        </div>
+        <div class="float-tag tag-code">{"code": "create"}</div>
+        <div class="float-tag tag-ai">✳ AI / ML</div>
+        <div class="float-tag tag-design">◈ DESIGN</div>
+      </div>
+      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-label">01 / ABOUT</div>
+      <div class="about-grid">
+        <h2 class="section-heading">Curious mind.<br><span>Builder's mindset.</span></h2>
+        <div class="about-copy">
+          <p>I'm Rohith, a B.Tech Computer Science student at VIT-AP. I like understanding how technology works and using that knowledge to build practical solutions.</p>
+          <p>My current focus is strengthening my foundations in data structures, full-stack development and system design, while exploring machine learning and generative AI. Outside development, I work on graphic design and gaming thumbnails.</p>
+          <div class="stats">
+            <div><strong>03+</strong><small>Areas I'm exploring</small></div>
+            <div><strong>01</strong><small>AWS certification</small></div>
+            <div><strong>∞</strong><small>Things to learn</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-label">02 / TOOLKIT</div>
+      <div class="section-title-row"><h2 class="section-heading">Skills & <span>interests.</span></h2><p>A growing toolkit, built one project at a time.</p></div>
+      <div class="skill-grid">
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3>Programming</h3><p>Java · Python · HTML · CSS · JavaScript</p><span class="skill-number">01</span></article>
+        <article class="skill-card"><div class="skill-icon">▧</div><h3>Web & Backend</h3><p>Flask · FastAPI · REST APIs · Responsive UI</p><span class="skill-number">02</span></article>
+        <article class="skill-card"><div class="skill-icon">✳</div><h3>Cloud & AI</h3><p>AWS fundamentals · Machine Learning · GenAI · Docker</p><span class="skill-number">03</span></article>
+        <article class="skill-card"><div class="skill-icon">◈</div><h3>Creative</h3><p>Photoshop · Thumbnail design · Visual storytelling</p><span class="skill-number">04</span></article>
+      </div>
+      <p class="note">This section reflects technologies and areas I've worked with or am actively learning.</p>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-label">03 / SELECTED WORK</div>
+      <div class="section-title-row"><h2 class="section-heading">Things I've <span>built.</span></h2><p>Small steps toward solving real problems.</p></div>
+      <div class="project-list">
+        <article class="project">
+          <div class="project-index">01</div><div class="project-main"><div class="project-type">FINTECH · WEB APP</div><h3>FinPlan</h3><p>A Flask-based personal finance application concept focused on helping users organise and understand their finances.</p><div class="chips"><span>Python</span><span>Flask</span><span>Web Development</span></div></div><div class="project-symbol">↗</div>
+        </article>
+        <article class="project">
+          <div class="project-index">02</div><div class="project-main"><div class="project-type">EDGE COMPUTING · IOT</div><h3>FogGuard</h3><p>A FastAPI-based fog computing prototype using simulated IoT devices to compare local fog processing with cloud processing and reduce bandwidth usage.</p><div class="chips"><span>FastAPI</span><span>Python</span><span>IoT</span><span>Edge Computing</span></div></div><div class="project-symbol">⌁</div>
+        </article>
+        <article class="project">
+          <div class="project-index">03</div><div class="project-main"><div class="project-type">CREATIVE · GRAPHIC DESIGN</div><h3>ShadowGFX</h3><p>Gaming thumbnail and promotional graphic design, combining image editing, lighting, composition and visual storytelling.</p><div class="chips"><span>Photoshop</span><span>Design</span><span>Visuals</span></div></div><div class="project-symbol">✳</div>
+        </article>
+      </div>
+      <p class="note">Project descriptions are concise portfolio summaries. Add repository and live-demo links when ready.</p>
+    </section>
+
+    <section class="section container" id="experience">
+      <div class="section-label">04 / JOURNEY</div>
+      <div class="journey-grid">
+        <div><h2 class="section-heading">Learning by <span>doing.</span></h2><p class="journey-intro">My journey is a mix of coursework, certifications, experiments and creative work.</p></div>
+        <div class="timeline">
+          <div class="timeline-item"><span class="timeline-date">EDUCATION</span><h3>B.Tech — Computer Science</h3><p>VIT-AP University · 3rd year</p></div>
+          <div class="timeline-item"><span class="timeline-date">CERTIFICATION</span><h3>AWS Certified Cloud Practitioner</h3><p>Cloud concepts, core AWS services, security and pricing fundamentals.</p></div>
+          <div class="timeline-item"><span class="timeline-date">CURRENT FOCUS</span><h3>Full-stack · DSA · AI/ML</h3><p>Building strong fundamentals and developing projects for real-world use.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <div class="section-label">05 / CONTACT</div>
+        <h2>Have an idea?<br><span>Let's build it.</span></h2>
+        <p>I'm open to learning opportunities, internships and creative or technical collaborations.</p>
+        <a class="button light" href="mailto:your.email@example.com">Email me <span>↗</span></a>
+        <div class="contact-foot"><span>ROHITH · DEVELOPER & CREATIVE</span><a href="#home">BACK TO TOP ↑</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><span>© <span id="year"></span> B. Sesha Rohith</span><span>Designed & built with HTML, CSS and JavaScript.</span></footer>
+  <script src="script.js"></script>
+</body>
 </html>
